@@ -6,7 +6,11 @@
     <title>Intro</title>
 </head>
 <body>
-	<h1>Introduction to PHP</h1>
+	<h1><?php echo 'Introduction to PHP'?></h1>
 	<a href="https://www.youtube.com/watch?v=LFQnjWttTmg">C++ Website</a>
+	<!--<?php phpinfo();?>-->
+	<ol>
+		<li>	<a href="01-DataTypes/DataTypes.php"> Типы данных </a>	</li>
+	</ol>
 </body>
 </html>
